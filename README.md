@@ -1,3 +1,3 @@
-I like MLsys, computer systems, agents, and neural nets
+I like MLsys, computer systems, infra, and agent systems
 
 
